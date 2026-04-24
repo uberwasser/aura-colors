@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Complete Guide to Aura Colors | Book, Course & Oracle Deck</title>
+    <meta name="description" content="Discover your aura color and transform your life. A comprehensive guide to understanding the 14 aura colors, relationships, career aptitude, and spiritual healing.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #0a0a0f;
+            --bg-secondary: #0d1b2a;
+            --bg-card: #12192a;
+            --text-primary: #f0ead6;
+            --text-secondary: #a8a8a8;
+            --gold: #c9a227;
+            --gold-light: #e8d591;
+            --amber: #ffbf69;
+            
+            /* Aura Colors */
+            --red: #e63946;
+            --orange: #f77f00;
+            --magenta: #d63384;
+            --yellow: #fcbf49;
+            --tan: #d4a574;
+            --green: #2a9d8f;
+            --blue: #4895ef;
+            --lavender: #b197d6;
+            --violet: #9d4edd;
+            --crystal: #e0fbfc;
+            --indigo: #3a0ca3;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Crimson Text', Georgia, serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Cinzel', serif;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(10, 10, 15, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(201, 162, 39, 0.2);
+        }
+        
+        nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-family: 'Cinzel', serif;
+            font-size: 1.2rem;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.85rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 6rem 2rem;
+            background: 
+                radial-gradient(ellipse at center, rgba(157, 78, 221, 0.15) 0%, transparent 50%),
+                radial-gradient(ellipse at 20% 80%, rgba(72, 149, 239, 0.1) 0%, transparent 40%),
+                radial-gradient(ellipse at 80% 20%, rgba(230, 57, 70, 0.1) 0%, transparent 40%),
+                var(--bg-primary);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c9a227' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.5;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 900px;
+        }
+        
+        .hero h1 {
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            color: var(--gold);
+            margin-bottom: 1rem;
+            text-shadow: 0 0 60px rgba(201, 162, 39, 0.5);
+        }
+        
+        .hero-subtitle {
+            font-size: clamp(1.2rem, 3vw, 1.8rem);
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+            font-style: italic;
+        }
+        
+        .hero-description {
+            font-size: 1.2rem;
+            color: var(--text-primary);
+            max-width: 700px;
+            margin: 0 auto 3rem;
+            opacity: 0.9;
+        }
+        
+        .cta-group {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 500;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: all 0.3s;
+            cursor: pointer;
+            border: none;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, var(--gold) 0%, #a88420 100%);
+            color: var(--bg-primary);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 40px rgba(201, 162, 39, 0.4);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            color: var(--gold);
+            border: 1px solid var(--gold);
+        }
+        
+        .btn-secondary:hover {
+            background: rgba(201, 162, 39, 0.1);
+        }
+        
+        /* Aura Spectrum Visual */
+        .aura-spectrum {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            margin: 3rem 0;
+            flex-wrap: wrap;
+        }
+        
+        .aura-color {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            animation: pulse 3s ease-in-out infinite;
+        }
+        
+        .aura-color:nth-child(1) { background: var(--red); animation-delay: 0s; }
+        .aura-color:nth-child(2) { background: var(--orange); animation-delay: 0.2s; }
+        .aura-color:nth-child(3) { background: var(--magenta); animation-delay: 0.4s; }
+        .aura-color:nth-child(4) { background: var(--yellow); animation-delay: 0.6s; }
+        .aura-color:nth-child(5) { background: var(--tan); animation-delay: 0.8s; }
+        .aura-color:nth-child(6) { background: var(--green); animation-delay: 1s; }
+        .aura-color:nth-child(7) { background: var(--blue); animation-delay: 1.2s; }
+        .aura-color:nth-child(8) { background: var(--lavender); animation-delay: 1.4s; }
+        .aura-color:nth-child(9) { background: var(--violet); animation-delay: 1.6s; }
+        .aura-color:nth-child(10) { background: var(--crystal); animation-delay: 1.8s; }
+        .aura-color:nth-child(11) { background: var(--indigo); animation-delay: 2s; }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.8; }
+            50% { transform: scale(1.1); opacity: 1; }
+        }
+        
+        /* Sections */
+        section {
+            padding: 6rem 0;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+        
+        .section-header h2 {
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            color: var(--gold);
+            margin-bottom: 1rem;
+        }
+        
+        .section-header p {
+            color: var(--text-secondary);
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+        
+        /* About Section */
+        .about {
+            background: var(--bg-secondary);
+        }
+        
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        
+        .about-content h3 {
+            color: var(--gold-light);
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+        }
+        
+        .about-content p {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+        
+        .feature-list {
+            list-style: none;
+            margin-top: 2rem;
+        }
+        
+        .feature-list li {
+            padding: 0.75rem 0;
+            padding-left: 2rem;
+            position: relative;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.95rem;
+        }
+        
+        .feature-list li::before {
+            content: '✦';
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+        }
+        
+        .book-mockup {
+            background: linear-gradient(135deg, var(--bg-card) 0%, #1a2540 100%);
+            border-radius: 8px;
+            padding: 3rem;
+            text-align: center;
+            border: 1px solid rgba(201, 162, 39, 0.3);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+        }
+        
+        .book-mockup .aura-circles {
+            display: flex;
+            justify-content: center;
+            gap: 0.3rem;
+            margin-bottom: 2rem;
+        }
+        
+        .book-mockup .aura-circles span {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+        }
+        
+        .book-mockup h4 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.5rem;
+            color: var(--gold);
+            margin-bottom: 0.5rem;
+        }
+        
+        .book-mockup p {
+            color: var(--text-secondary);
+            font-style: italic;
+        }
+        
+        /* 14 Colors Section */
+        .colors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .color-card {
+            background: var(--bg-card);
+            border-radius: 8px;
+            padding: 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s;
+        }
+        
+        .color-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(201, 162, 39, 0.3);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .color-card .color-dot {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            margin-bottom: 1rem;
+            box-shadow: 0 0 20px currentColor;
+        }
+        
+        .color-card h4 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .color-card .family {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--text-secondary);
+            margin-bottom: 0.75rem;
+        }
+        
+        .color-card p {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+        
+        /* Three Families */
+        .families {
+            background: var(--bg-secondary);
+        }
+        
+        .family-cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+        
+        .family-card {
+            background: var(--bg-card);
+            border-radius: 12px;
+            padding: 2.5rem;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .family-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+        }
+        
+        .family-card.physical::before { background: linear-gradient(90deg, var(--red), var(--orange), var(--yellow), var(--tan)); }
+        .family-card.mental::before { background: linear-gradient(90deg, var(--green), #7cb896, #b5c4a1, #c9d4a5); }
+        .family-card.emotional::before { background: linear-gradient(90deg, var(--blue), var(--lavender), var(--violet), var(--indigo)); }
+        
+        .family-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .family-colors {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            margin: 1.5rem 0;
+            flex-wrap: wrap;
+        }
+        
+        .family-colors span {
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+        }
+        
+        .family-card p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+        
+        /* Oracle Deck Section */
+        .oracle {
+            background: linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+        }
+        
+        .oracle-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        
+        .oracle-cards {
+            display: flex;
+            justify-content: center;
+            gap: -30px;
+        }
+        
+        .oracle-card {
+            width: 140px;
+            height: 200px;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            border-radius: 12px;
+            border: 2px solid var(--gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Cinzel', serif;
+            color: var(--gold);
+            font-size: 1.5rem;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+            position: relative;
+        }
+        
+        .oracle-card:nth-child(2) { transform: translateX(-30px) rotate(-5deg); }
+        .oracle-card:nth-child(3) { transform: translateX(-60px) rotate(-10deg); }
+        
+        .oracle-info h3 {
+            color: var(--gold);
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .oracle-info p {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+        
+        /* Course Section */
+        .course {
+            background: var(--bg-secondary);
+        }
+        
+        .course-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+        
+        .course-modules {
+            display: grid;
+            gap: 1rem;
+        }
+        
+        .module {
+            background: var(--bg-card);
+            border-radius: 8px;
+            padding: 1.5rem;
+            display: flex;
+            gap: 1rem;
+            align-items: flex-start;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        
+        .module-number {
+            background: var(--gold);
+            color: var(--bg-primary);
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 0.85rem;
+            flex-shrink: 0;
+        }
+        
+        .module h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.3rem;
+            color: var(--gold-light);
+        }
+        
+        .module p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+        
+        /* Author Section */
+        .author {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .author-avatar {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--violet), var(--indigo));
+            margin: 0 auto 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            box-shadow: 0 0 40px rgba(157, 78, 221, 0.4);
+        }
+        
+        .author h3 {
+            color: var(--gold);
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+        
+        /* Newsletter */
+        .newsletter {
+            background: var(--bg-card);
+            border-radius: 12px;
+            padding: 3rem;
+            text-align: center;
+            border: 1px solid rgba(201, 162, 39, 0.2);
+        }
+        
+        .newsletter h3 {
+            color: var(--gold);
+            margin-bottom: 1rem;
+        }
+        
+        .newsletter p {
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+        }
+        
+        .newsletter-form {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        
+        .newsletter-form input {
+            flex: 1;
+            padding: 1rem 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 4px;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.9rem;
+        }
+        
+        .newsletter-form input:focus {
+            outline: none;
+            border-color: var(--gold);
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--bg-primary);
+            border-top: 1px solid rgba(201, 162, 39, 0.1);
+            padding: 3rem 0;
+            text-align: center;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .footer-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.85rem;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: var(--gold);
+        }
+        
+        .copyright {
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 900px) {
+            .about-grid, .oracle-content, .course-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .family-cards {
+                grid-template-columns: 1fr;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .newsletter-form {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="#" class="logo">AURA COLORS</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#colors">The 14 Colors</a></li>
+                <li><a href="#oracle">Oracle Deck</a></li>
+                <li><a href="#course">Course</a></li>
+                <li><a href="#author">Author</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>The Complete Guide to Aura Colors</h1>
+            <p class="hero-subtitle">Discover Your True Self Through the Spectrum of Light</p>
+            <p class="hero-description">
+                A comprehensive journey into the 14 aura colors — their meanings, interactions, 
+                and how they shape your personality, relationships, career, and spiritual path.
+            </p>
+            
+            <div class="aura-spectrum">
+                <div class="aura-color"></div>
+                <div class="aura-color"></div>
+                <div class="aura-color"></div>
+                <div class="aura-color"></div>
+                <div class="aura-color"></div>
+                <div class="aura-color"></div>
+                <div class="aura-color"></div>
+                <div class="aura-color"></div>
+                <div class="aura-color"></div>
+                <div class="aura-color"></div>
+                <div class="aura-color"></div>
+            </div>
+            
+            <div class="cta-group">
+                <a href="#about" class="btn btn-primary">Explore the Book</a>
+                <a href="#course" class="btn btn-secondary">View Course</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h3>Five Books. One Integrated System.</h3>
+                    <p>
+                        This guide synthesizes decades of research from Barbara Oslie's <em>Color Your Life</em>, 
+                        Denise Jarvie's <em>Secret Language of Light</em>, Ted Andrews' <em>Simplified Magick</em>, 
+                        and Nancy Ann Tappe's <em>Understanding Indigo</em> into a single, practical resource.
+                    </p>
+                    <p>
+                        Whether you're discovering your aura color for the first time or deepening your 
+                        understanding of energy healing, this book offers clear guidance, practical exercises, 
+                        and profound insights.
+                    </p>
+                    <ul class="feature-list">
+                        <li>Complete profiles of all 14 aura colors</li>
+                        <li>Relationship compatibility guides</li>
+                        <li>Career aptitude by color type</li>
+                        <li>Self-assessment quizzes and exercises</li>
+                        <li>Color healing and protection techniques</li>
+                        <li>44-card oracle deck reference</li>
+                    </ul>
+                </div>
+                <div class="book-mockup">
+                    <div class="aura-circles">
+                        <span style="background: var(--red)"></span>
+                        <span style="background: var(--orange)"></span>
+                        <span style="background: var(--magenta)"></span>
+                        <span style="background: var(--yellow)"></span>
+                        <span style="background: var(--tan)"></span>
+                        <span style="background: var(--green)"></span>
+                        <span style="background: var(--blue)"></span>
+                        <span style="background: var(--lavender)"></span>
+                        <span style="background: var(--violet)"></span>
+                        <span style="background: var(--crystal)"></span>
+                        <span style="background: var(--indigo)"></span>
+                    </div>
+                    <h4>The Complete Guide to Aura Colors</h4>
+                    <p>Coming 2026</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="colors">
+        <div class="container">
+            <div class="section-header">
+                <h2>The 14 Aura Colors</h2>
+                <p>Each color represents a unique energy signature, strengths, and life path.</p>
+            </div>
+            
+            <div class="family-cards">
+                <div class="family-card physical">
+                    <h3>Physical Family</h3>
+                    <p>Ground yourself in the material world</p>
+                    <div class="family-colors">
+                        <span style="background: var(--red)"></span>
+                        <span style="background: var(--orange)"></span>
+                        <span style="background: var(--magenta)"></span>
+                        <span style="background: var(--yellow)"></span>
+                        <span style="background: var(--tan)"></span>
+                    </div>
+                    <p>Action-oriented, practical, embodied</p>
+                </div>
+                <div class="family-card mental">
+                    <h3>Mental Family</h3>
+                    <p>Navigate through logic and analysis</p>
+                    <div class="family-colors">
+                        <span style="background: var(--green)"></span>
+                        <span style="background: #7cb896"></span>
+                        <span style="background: #b5c4a1"></span>
+                        <span style="background: #c9d4a5"></span>
+                    </div>
+                    <p>Goal-focused, structured, purposeful</p>
+                </div>
+                <div class="family-card emotional">
+                    <h3>Emotional-Spiritual Family</h3>
+                    <p>Connect heart, soul, and spirit</p>
+                    <div class="family-colors">
+                        <span style="background: var(--blue)"></span>
+                        <span style="background: var(--lavender)"></span>
+                        <span style="background: var(--violet)"></span>
+                        <span style="background: var(--crystal)"></span>
+                        <span style="background: var(--indigo)"></span>
+                    </div>
+                    <p>Intuitive, compassionate, transcendent</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="oracle" class="oracle">
+        <div class="container">
+            <div class="oracle-content">
+                <div class="oracle-cards">
+                    <div class="oracle-card">44</div>
+                    <div class="oracle-card">☀</div>
+                    <div class="oracle-card">✧</div>
+                </div>
+                <div class="oracle-info">
+                    <h3>Oracle Deck</h3>
+                    <p>
+                        The 44-card Secret Language of Light oracle deck, based on Denise Jarvie's 
+                        system, maps all 14 aura colors across seven spiritual rays. Each card 
+                        offers guidance for healing, growth, and self-discovery.
+                    </p>
+                    <p>
+                        The deck serves as both a divination tool and a teaching instrument, 
+                        bringing the abstract concepts of aura colors into tangible, readable form.
+                    </p>
+                    <a href="#" class="btn btn-primary">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="course" class="course">
+        <div class="container">
+            <div class="section-header">
+                <h2>Comprehensive Course</h2>
+                <p>From basics to advanced aura reading and healing techniques.</p>
+            </div>
+            
+            <div class="course-content">
+                <div class="course-modules">
+                    <div class="module">
+                        <div class="module-number">1</div>
+                        <div>
+                            <h4>Foundations of the Aura</h4>
+                            <p>Understanding the energy field and the 14 color system</p>
+                        </div>
+                    </div>
+                    <div class="module">
+                        <div class="module-number">2</div>
+                        <div>
+                            <h4>Identifying Your Colors</h4>
+                            <p>Self-assessment quizzes and reading techniques</p>
+                        </div>
+                    </div>
+                    <div class="module">
+                        <div class="module-number">3</div>
+                        <div>
+                            <h4>The Three Families</h4>
+                            <p>Physical, Mental, and Emotional-Spiritual energy patterns</p>
+                        </div>
+                    </div>
+                    <div class="module">
+                        <div class="module-number">4</div>
+                        <div>
+                            <h4>Relationships & Compatibility</h4>
+                            <p>Understanding how colors interact in relationships</p>
+                        </div>
+                    </div>
+                    <div class="module">
+                        <div class="module-number">5</div>
+                        <div>
+                            <h4>Career & Life Purpose</h4>
+                            <p>Vocational guidance aligned with your aura type</p>
+                        </div>
+                    </div>
+                    <div class="module">
+                        <div class="module-number">6</div>
+                        <div>
+                            <h4>Healing with Light</h4>
+                            <p>Colorpuncture, meditation, and energy protection</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="newsletter">
+                    <h3>Get Course Updates</h3>
+                    <p>Be the first to know when the course launches. Join the waiting list.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="your.email@example.com">
+                        <button type="submit" class="btn btn-primary">Join</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="author">
+        <div class="container">
+            <div class="author">
+                <div class="author-avatar">✧</div>
+                <h3>About the Author</h3>
+                <p>
+                    A lifelong student of energy medicine and spiritual psychology, the author 
+                    has spent decades studying aura colors across multiple traditions — from 
+                    Barbara Oslie's color therapy to Ted Andrews' Qabalistic system to 
+                    Nancy Ann Tappe's groundbreaking work with Indigo children.
+                </p>
+                <p>
+                    This book represents years of synthesis, practice, and teaching, 
+                    distilling complex spiritual concepts into accessible, practical guidance 
+                    for modern seekers.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#colors">The 14 Colors</a>
+                <a href="#oracle">Oracle Deck</a>
+                <a href="#course">Course</a>
+                <a href="#">Contact</a>
+                <a href="#">Privacy</a>
+            </div>
+            <p class="copyright">© 2026 Aura Colors Guide. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
